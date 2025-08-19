@@ -320,7 +320,7 @@ auto ZoomControl::updateZoomPresentationValue(size_t pageNo) -> bool {
     XojPageView* page = view->getViewFor(view->getCurrentPage());
     if (!page) {
         g_warning("Cannot update zoomPresentationValue yet. This should only happen on startup! ");
-        return true;
+        return false;
     }
 
     Rectangle widget_rect = getVisibleRect();
